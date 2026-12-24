@@ -10,7 +10,6 @@ Eclipse Dock transforms the Start menu and taskbar with customizable Liquid Glas
 
 - [Download the 1.0.3 Windows installer](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/eclipse-dock-v1.0.3/Eclipse-Dock-Setup-1.0.3.exe)
 - [Release notes](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/eclipse-dock-v1.0.3)
-- [Official website](https://maspoc.netlify.app/#project-eclipse-dock)
 
 The installer is currently unsigned. Free for personal use.
 
