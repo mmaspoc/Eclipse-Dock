@@ -4,20 +4,17 @@
 
 Eclipse Dock transforms the Start menu and taskbar with customizable Liquid Glass surfaces, smooth animations and original Windows app icons. Windows remains underneath, with a built-in recovery path.
 
-## Download
+## Safety notice for 1.0.4
 
-**Eclipse Dock 1.0.4 for Windows 11 x64**
+**Download paused on 28 December 2026**
 
-- [Download the 1.0.4 Windows installer](https://github.com/mmaspoc/Eclipse-Dock/releases/download/v1.0.4/Eclipse-Dock-Setup-1.0.4.exe)
-- [Release notes and checksums](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.4)
+Microsoft Defender quarantined the recovery helper, **EclipseRestore.exe**, on a Windows 11 PC running Eclipse Dock 1.0.4. The detection was **Trojan:Win32/Wacatac.C!ml**. We are investigating the cause. A false positive has not been confirmed.
 
-Free for personal use. The installer is unsigned. If you have 1.0 through 1.0.3, choose **Update** to keep your settings and pins.
+Please do not install, run or redistribute version 1.0.4. Leave quarantined files in place and keep Windows Security enabled. The dock cannot safely replace the Windows taskbar without the recovery helper. If the Windows taskbar is missing, open Task Manager with **Ctrl + Shift + Esc**, select **Windows Explorer** and choose **Restart**.
 
-## What changed in 1.0.4
+If you ran this version, check [Windows Security protection history](https://support.microsoft.com/en-us/windows/protection-history-f1e5fd95-09b4-46d1-b8c7-1059a1e09708) and run a scan. You can turn off Eclipse Dock under **Settings → Apps → Startup** while we investigate.
 
-If you saw an empty strip under maximized apps, open **Taskbar settings → Visibility** and choose **Auto-hide** or **Intelligent hide**. Both modes now give apps the space previously reserved for the hidden Windows taskbar on the primary display. **Always visible** still keeps space for the dock.
-
-Eclipse also recognizes fullscreen players that keep their maximized window style. If an app remembers its old size, maximize it again or leave and re-enter fullscreen once. Other Windows toolbars can still reserve their own space.
+[Release status](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.4)
 
 ## Features
 
@@ -28,8 +25,8 @@ Eclipse also recognizes fullscreen players that keep their maximized window styl
 - Optional launch at sign-in and a built-in Windows taskbar restore action.
 - Built with Rust, Win32, Direct2D and DirectWrite. No embedded browser, ads or account requirement.
 
-## Recovery and support
+## Support
 
-Press **Ctrl+Alt+Shift+R** to restore the Windows taskbar in an emergency. You can also right-click the dock and choose **Restore Windows taskbar**. Report issues through this repository or contact [maspoc](https://github.com/mmaspoc).
+Report issues through this repository or contact [maspoc](https://github.com/mmaspoc).
 
-This repository hosts downloads, documentation and support. The application source is private.
+This repository hosts product information and support. The application source is private.
