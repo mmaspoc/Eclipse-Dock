@@ -1,32 +1,37 @@
-# Eclipse Dock
+# Eclipse Dock Desktop
 
-**A lightweight Windows 11 desktop experience built with Rust, by maspoc.**
+**[Download Eclipse Dock Desktop 1.0.5](https://github.com/mmaspoc/Eclipse-Dock/releases/download/v1.0.5/Eclipse-Dock-Setup-1.0.5.exe)** · [Release notes and checksums](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.5)
 
-Eclipse Dock transforms the Start menu and taskbar with customizable Liquid Glass surfaces, smooth animations and original Windows app icons. Windows remains underneath, with a built-in recovery path.
+Windows 11 x64 · Rust · Free for personal use · by [maspoc](https://github.com/mmaspoc)
 
-## Safety notice for 1.0.4
+Eclipse brings a centred dock, Start menu and desktop widgets to Windows 11. Keep your own wallpaper, browse open windows from the dock and use the Windows key to search apps, files and settings.
 
-**Download paused on 28 December 2026**
+## Getting started
 
-Microsoft Defender quarantined the recovery helper, **EclipseRestore.exe**, on a Windows 11 PC running Eclipse Dock 1.0.4. The detection was **Trojan:Win32/Wacatac.C!ml**. We are investigating the cause. A false positive has not been confirmed.
+1. Download the Windows installer above. It has no Windows publisher signature. Keep Windows Security enabled. If Windows blocks the file, stop and check the warning.
+2. Choose **Install** and open **Eclipse Dock Desktop**. Desktop is a separate edition with its own settings and shortcuts. It leaves previous editions in place.
+3. To use the bottom edge for Eclipse, enable **Automatically hide the taskbar** in Windows and **Use Eclipse at the bottom edge** in Eclipse Taskbar settings. With Windows auto-hide off, Eclipse sits above the native taskbar.
+4. Right-click the dock for settings. Choose **Desktop customisation** for widgets and **Startup** for optional sign-in.
 
-Please do not install, run or redistribute version 1.0.4. Leave quarantined files in place and keep Windows Security enabled. The dock cannot safely replace the Windows taskbar without the recovery helper. If the Windows taskbar is missing, open Task Manager with **Ctrl + Shift + Esc**, select **Windows Explorer** and choose **Restart**.
+## In 1.0.5
 
-If you ran this version, check [Windows Security protection history](https://support.microsoft.com/en-us/windows/protection-history-f1e5fd95-09b4-46d1-b8c7-1059a1e09708) and run a scan. You can turn off Eclipse Dock under **Settings → Apps → Startup** while we investigate.
+- Choose from ten Start layouts, six dock designs and five launch animations. Adjust the icon size, blur, accents and gradients.
+- Arrange clocks, folders, system monitors and music widgets. Each of the 13 categories has ten styles.
+- Use media controls for supported Spotify and Rustify sessions. Select local lyrics files for the lyrics widget.
+- Reveal the dock at the bottom of a borderless fullscreen app. The revised edge reduces Windows taskbar flashes when the last window minimises.
 
-[Release status](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.4)
+Windows manages its own taskbar, native tray and system menus. It may still show the taskbar during system actions. Exclusive fullscreen apps may block the dock.
 
-## Features
+## Returning to Windows
 
-- Six taskbar designs, ten Start layouts and five launch animations.
-- Native app icons, pinned and running apps, window previews and optional icon bubbles.
-- Control Center with Wi-Fi, Bluetooth, sound, battery, brightness (where supported), clock and notifications.
-- Media controls, configurable materials, accents, blur, sizing, and transparency.
-- Optional launch at sign-in and a built-in Windows taskbar restore action.
-- Built with Rust, Win32, Direct2D and DirectWrite. No embedded browser, ads or account requirement.
+**Ctrl + Esc** opens Windows Start. **Exit Eclipse Dock** ends the current session. **Ctrl + Alt + Shift + R** closes this edition and switches off its sign-in shortcut. You can also open the installer and choose **Recovery → Use Windows only**, even if the app will not start.
+
+## Version 1.0.4 remains withdrawn
+
+Microsoft Defender flagged the recovery helper shipped with 1.0.4. The detection has not been confirmed as a false positive. Do not run or redistribute 1.0.4. Leave quarantined files in place and keep Windows Security on. [Read the original safety notice](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.4).
+
+Desktop 1.0.5 runs independently of that helper. It does not repair or uninstall 1.0.4.
 
 ## Support
 
-Report issues through this repository or contact [maspoc](https://github.com/mmaspoc).
-
-This repository hosts product information and support. The application source is private.
+[Report a problem](https://github.com/mmaspoc/Eclipse-Dock/issues) with your Windows version, display scaling and steps to reproduce it. Leave personal information out of public reports. This repository hosts downloads and product information. The application source is private.
