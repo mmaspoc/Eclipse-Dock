@@ -1,6 +1,6 @@
 # Eclipse Dock Desktop
 
-**[Download Eclipse Dock Desktop 1.0.6](https://github.com/mmaspoc/Eclipse-Dock/releases/download/v1.0.6/Eclipse-Dock-Setup-1.0.6.exe)** · [Release notes and checksums](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.6)
+**[Download Eclipse Dock Desktop 1.0.5](https://github.com/mmaspoc/Eclipse-Dock/releases/download/v1.0.5/Eclipse-Dock-Setup-1.0.5.exe)** · [Release notes and checksums](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.5)
 
 Windows 11 x64 · Rust · Free for personal use · by [maspoc](https://github.com/mmaspoc)
 
@@ -8,21 +8,17 @@ Eclipse brings a centred dock, Start menu and desktop widgets to Windows 11. Kee
 
 ## Getting started
 
-1. If you have Desktop 1.0.5, use **Settings → Updates** or download the installer above. Choose **Update** to keep your pins and settings. For a first installation choose **Install**. The installer has no Windows publisher signature. Keep Windows Security on. If Windows blocks a file, stop and check the warning.
-2. Open **Eclipse Dock Desktop** from Start. Right-click the dock to open Settings. Sign-in is optional.
-3. For the Eclipse edge, enable **Automatically hide the taskbar** in Windows and **Use Eclipse at the bottom edge** in Eclipse taskbar settings. With Windows auto-hide off, Eclipse sits above the native taskbar.
+1. Download the Windows installer above. It has no Windows publisher signature. Keep Windows Security enabled. If Windows blocks the file, stop and check the warning.
+2. Choose **Install** and open **Eclipse Dock Desktop**. Desktop is a separate edition with its own settings and shortcuts. It leaves previous editions in place.
+3. To use the bottom edge for Eclipse, enable **Automatically hide the taskbar** in Windows and **Use Eclipse at the bottom edge** in Eclipse Taskbar settings. With Windows auto-hide off, Eclipse sits above the native taskbar.
+4. Right-click the dock for settings. Choose **Desktop customisation** for widgets and **Startup** for optional sign-in.
 
-## Automatic lyrics in 1.0.6
+## In 1.0.5
 
-Open **Desktop customisation → Lyrics**. Check **Auto lyrics** and select **Add to desktop**. If the widget is already on your desktop, turn on **Auto lyrics** once. Play a song in Spotify or Rustify.
-
-- Auto lyrics sends the song title and artist to [LRCLIB](https://lrclib.net/docs). Audio, playback position and local files stay on your PC. Privacy mode stops lookups.
-- Timed lines follow playback when your player shares its position. Scroll to browse or choose **Follow song** to jump back. When only plain text is available, use the arrows or scroll.
-- **Link lyrics** gives your own .lrc or .txt file priority. **Unlink** keeps the file and allows online matching again. Some tracks have no close match.
-
-## Make it yours
-
-Choose from ten Start layouts, six dock designs and ten styles for each of the 13 widget categories. Adjust the icon size, blur, accents and gradients. Arrange clocks, folders, system monitors and music controls on the desktop.
+- Choose from ten Start layouts, six dock designs and five launch animations. Adjust the icon size, blur, accents and gradients.
+- Arrange clocks, folders, system monitors and music widgets. Each of the 13 categories has ten styles.
+- Use media controls for supported Spotify and Rustify sessions. Select local lyrics files for the lyrics widget.
+- Reveal the dock at the bottom of a borderless fullscreen app. The revised edge reduces Windows taskbar flashes when the last window minimises.
 
 Windows manages its own taskbar, native tray and system menus. It may still show the taskbar during system actions. Exclusive fullscreen apps may block the dock.
 
@@ -34,7 +30,7 @@ Windows manages its own taskbar, native tray and system menus. It may still show
 
 Microsoft Defender flagged the recovery helper shipped with 1.0.4. The detection has not been confirmed as a false positive. Do not run or redistribute 1.0.4. Leave quarantined files in place and keep Windows Security on. [Read the original safety notice](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.4).
 
-Desktop 1.0.6 runs independently of that helper. It does not repair or uninstall 1.0.4.
+Desktop 1.0.5 runs independently of that helper. It does not repair or uninstall 1.0.4.
 
 ## Support
 
