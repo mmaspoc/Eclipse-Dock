@@ -1,6 +1,8 @@
 # Eclipse Dock Desktop
 
-**[Download Eclipse Dock Desktop 1.0.5](https://github.com/mmaspoc/Eclipse-Dock/releases/download/v1.0.5/Eclipse-Dock-Setup-1.0.5.exe)** · [Release notes and checksums](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.5)
+**[Eclipse Dock Desktop 1.0.8 · Horizon (testing prerelease)](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.8)** · [All releases](https://github.com/mmaspoc/Eclipse-Dock/releases)
+
+Horizon is an unsigned, manual-download test build for isolated testing only. It is not in the automatic update channel. No stable installer is currently confirmed available.
 
 Windows 11 x64 · Rust · Free for personal use · by [maspoc](https://github.com/mmaspoc)
 
@@ -8,12 +10,12 @@ Eclipse brings a centred dock, Start menu and desktop widgets to Windows 11. Kee
 
 ## Getting started
 
-1. Download the Windows installer above. It has no Windows publisher signature. Keep Windows Security enabled. If Windows blocks the file, stop and check the warning.
+1. For isolated testing only, review the Horizon release notes and checksums. The installer has no Windows publisher signature. Keep Windows Security enabled. If Windows flags a file, stop and leave it quarantined.
 2. Choose **Install** and open **Eclipse Dock Desktop**. Desktop is a separate edition with its own settings and shortcuts. It leaves previous editions in place.
 3. To use the bottom edge for Eclipse, enable **Automatically hide the taskbar** in Windows and **Use Eclipse at the bottom edge** in Eclipse Taskbar settings. With Windows auto-hide off, Eclipse sits above the native taskbar.
 4. Right-click the dock for settings. Choose **Desktop customisation** for widgets and **Startup** for optional sign-in.
 
-## In 1.0.5
+## Desktop features
 
 - Choose from ten Start layouts, six dock designs and five launch animations. Adjust the icon size, blur, accents and gradients.
 - Arrange clocks, folders, system monitors and music widgets. Each of the 13 categories has ten styles.
@@ -24,13 +26,15 @@ Windows manages its own taskbar, native tray and system menus. It may still show
 
 ## Returning to Windows
 
-**Ctrl + Esc** opens Windows Start. **Exit Eclipse Dock** ends the current session. **Ctrl + Alt + Shift + R** closes this edition and switches off its sign-in shortcut. You can also open the installer and choose **Recovery → Use Windows only**, even if the app will not start.
+**Ctrl + Esc** opens Windows Start. Exit Eclipse Dock ends the current session. In Horizon, search for **Use Windows only** to find the recovery shortcut. **Ctrl + Alt + Shift + R** closes this edition and switches off its sign-in shortcut. You can also open the installer and choose **Recovery → Use Windows only**, even if the app will not start.
 
-## Version 1.0.4 remains withdrawn
+## Versions 1.0.4 and 1.0.6 remain withdrawn
 
 Microsoft Defender flagged the recovery helper shipped with 1.0.4. The detection has not been confirmed as a false positive. Do not run or redistribute 1.0.4. Leave quarantined files in place and keep Windows Security on. [Read the original safety notice](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.4).
 
 Desktop 1.0.5 runs independently of that helper. It does not repair or uninstall 1.0.4.
+
+Version 1.0.6 was also withdrawn following a Microsoft Defender alert whose cause remains unresolved. Do not run or redistribute either withdrawn version. [Horizon release notes and safety guidance](https://github.com/mmaspoc/Eclipse-Dock/releases/tag/v1.0.8).
 
 ## Support
 
